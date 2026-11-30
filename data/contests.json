@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-11-29T03:24:40.777966",
-  "totalCount": 21,
+  "lastUpdated": "2026-11-30T03:52:09.915187",
+  "totalCount": 20,
   "contests": [
     {
       "id": "contestkorea-202611090067",
@@ -15,45 +15,8 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-11-29T03:24:14.039162",
+      "scrapedAt": "2026-11-30T03:51:45.957534",
       "status": "completed"
-    },
-    {
-      "id": "linkareer-367499",
-      "title": "2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전",
-      "description": "",
-      "organizer": "",
-      "deadline": "2026-11-29",
-      "startDate": "2026-11-29",
-      "prize": "",
-      "url": "https://linkareer.com/activity/367499",
-      "thumbnailUrl": "",
-      "category": "data",
-      "source": "linkareer",
-      "tags": [
-        "AI",
-        "데이터"
-      ],
-      "scrapedAt": "2026-11-29T03:24:28.919967",
-      "status": "active"
-    },
-    {
-      "id": "linkareer-367472",
-      "title": "[서울특별시동부교육지원청] 2026년 서울교육 AI 활용 공모전",
-      "description": "",
-      "organizer": "",
-      "deadline": "2026-11-29",
-      "startDate": "2026-11-29",
-      "prize": "",
-      "url": "https://linkareer.com/activity/367472",
-      "thumbnailUrl": "",
-      "category": "other",
-      "source": "linkareer",
-      "tags": [
-        "AI"
-      ],
-      "scrapedAt": "2026-11-29T03:24:29.113851",
-      "status": "active"
     },
     {
       "id": "contestkorea-202611220001",
@@ -64,13 +27,13 @@
       "startDate": "2026-11-06",
       "prize": "",
       "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202611220001",
-      "thumbnailUrl": "https://www.contestkorea.com/pub/img/board/ic_new.gif",
+      "thumbnailUrl": "",
       "category": "other",
       "source": "contestkorea",
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-11-29T03:24:14.038260",
+      "scrapedAt": "2026-11-30T03:51:45.956119",
       "status": "active"
     },
     {
@@ -86,7 +49,25 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-11-29T03:24:14.038810",
+      "scrapedAt": "2026-11-30T03:51:45.956983",
+      "status": "active"
+    },
+    {
+      "id": "linkareer-367572",
+      "title": "[대상 100만원] ⌜AI 안씀 공모전⌟ ✏️이번만큼은 '직접' 써볼게",
+      "description": "",
+      "organizer": "",
+      "deadline": "2026-11-30",
+      "startDate": "2026-11-30",
+      "prize": "",
+      "url": "https://linkareer.com/activity/367572",
+      "thumbnailUrl": "",
+      "category": "other",
+      "source": "linkareer",
+      "tags": [
+        "AI"
+      ],
+      "scrapedAt": "2026-11-30T03:51:55.173149",
       "status": "active"
     },
     {
@@ -104,23 +85,7 @@
       "tags": [
         "해커톤"
       ],
-      "scrapedAt": "2026-11-29T03:24:14.038088",
-      "status": "active"
-    },
-    {
-      "id": "wevity-112329",
-      "title": "2026 제천시장배 전국 e-스포츠 대회",
-      "description": "",
-      "organizer": "제천시",
-      "deadline": "2026-12-07",
-      "startDate": "2026-11-29",
-      "prize": "",
-      "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112329",
-      "thumbnailUrl": "",
-      "category": "other",
-      "source": "wevity",
-      "tags": [],
-      "scrapedAt": "2026-11-29T03:24:35.797157",
+      "scrapedAt": "2026-11-30T03:51:45.955820",
       "status": "active"
     },
     {
@@ -129,7 +94,7 @@
       "description": "",
       "organizer": "대구광역시 남구청, 계명대학교 창업지원단",
       "deadline": "2026-12-09",
-      "startDate": "2026-11-29",
+      "startDate": "2026-11-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112549",
       "thumbnailUrl": "",
@@ -138,12 +103,12 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-11-29T03:24:33.127309",
+      "scrapedAt": "2026-11-30T03:52:02.016818",
       "status": "active"
     },
     {
       "id": "thinkcontest-113301",
-      "title": "2026 경남 3D 웹툰 배경 활용 사례 공모전",
+      "title": "기존 게시판에 업데이트 완료  // 2026 경남 3D 웹툰 배경 활용 사례 공모전",
       "description": "",
       "organizer": "경상남도, 경남문화예술진흥원",
       "deadline": "2026-12-10",
@@ -156,7 +121,7 @@
       "tags": [
         "웹"
       ],
-      "scrapedAt": "2026-11-29T03:24:16.498822",
+      "scrapedAt": "2026-11-30T03:51:48.274413",
       "status": "active"
     },
     {
@@ -165,7 +130,7 @@
       "description": "",
       "organizer": "국토안전관리원",
       "deadline": "2026-12-10",
-      "startDate": "2026-11-29",
+      "startDate": "2026-11-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112568",
       "thumbnailUrl": "",
@@ -175,7 +140,7 @@
         "AI",
         "데이터"
       ],
-      "scrapedAt": "2026-11-29T03:24:33.097234",
+      "scrapedAt": "2026-11-30T03:52:01.984212",
       "status": "active"
     },
     {
@@ -191,7 +156,7 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-11-29T03:24:14.037317",
+      "scrapedAt": "2026-11-30T03:51:45.954624",
       "status": "active"
     },
     {
@@ -200,7 +165,7 @@
       "description": "",
       "organizer": "서울특별시동부교육지원청",
       "deadline": "2026-12-11",
-      "startDate": "2026-11-29",
+      "startDate": "2026-11-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112438",
       "thumbnailUrl": "",
@@ -209,7 +174,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-11-29T03:24:33.151988",
+      "scrapedAt": "2026-11-30T03:52:02.049634",
       "status": "active"
     },
     {
@@ -218,7 +183,7 @@
       "description": "",
       "organizer": "(주)아캐인",
       "deadline": "2026-12-13",
-      "startDate": "2026-11-29",
+      "startDate": "2026-11-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112343",
       "thumbnailUrl": "",
@@ -227,7 +192,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-11-29T03:24:33.044045",
+      "scrapedAt": "2026-11-30T03:52:01.918306",
       "status": "active"
     },
     {
@@ -236,7 +201,7 @@
       "description": "",
       "organizer": "국토교통부",
       "deadline": "2026-12-14",
-      "startDate": "2026-11-29",
+      "startDate": "2026-11-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=22&gbn=view&gp=1&ix=112299",
       "thumbnailUrl": "",
@@ -245,7 +210,25 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-11-29T03:24:40.014782",
+      "scrapedAt": "2026-11-30T03:52:09.274600",
+      "status": "active"
+    },
+    {
+      "id": "thinkcontest-113308",
+      "title": "[1분 참여/경품] 제주개발공사 웹진 '삼다소담' 구독 이벤트 (~12/18)",
+      "description": "",
+      "organizer": "제주특별자치도개발공사(JPDC)",
+      "deadline": "2026-12-18",
+      "startDate": "2026-11-27",
+      "prize": "",
+      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113308",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/81c78dbc88034168a6976cb77292c458.png",
+      "category": "web_mobile",
+      "source": "thinkcontest",
+      "tags": [
+        "웹"
+      ],
+      "scrapedAt": "2026-11-30T03:51:48.274363",
       "status": "active"
     },
     {
@@ -263,7 +246,7 @@
       "tags": [
         "게임"
       ],
-      "scrapedAt": "2026-11-29T03:24:14.038436",
+      "scrapedAt": "2026-11-30T03:51:45.956405",
       "status": "active"
     },
     {
@@ -272,7 +255,7 @@
       "description": "",
       "organizer": "세종사이버대학교",
       "deadline": "2026-12-20",
-      "startDate": "2026-11-29",
+      "startDate": "2026-11-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
       "thumbnailUrl": "",
@@ -281,7 +264,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-11-29T03:24:33.180944",
+      "scrapedAt": "2026-11-30T03:52:02.081563",
       "status": "active"
     },
     {
@@ -290,7 +273,7 @@
       "description": "",
       "organizer": "saaskr",
       "deadline": "2026-12-20",
-      "startDate": "2026-11-29",
+      "startDate": "2026-11-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112277",
       "thumbnailUrl": "",
@@ -301,7 +284,7 @@
         "웹",
         "게임"
       ],
-      "scrapedAt": "2026-11-29T03:24:35.822079",
+      "scrapedAt": "2026-11-30T03:52:05.165575",
       "status": "active"
     },
     {
@@ -317,7 +300,7 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-11-29T03:24:14.038632",
+      "scrapedAt": "2026-11-30T03:51:45.956701",
       "status": "active"
     },
     {
@@ -326,7 +309,7 @@
       "description": "",
       "organizer": "중앙대학교",
       "deadline": "2026-12-31",
-      "startDate": "2026-11-29",
+      "startDate": "2026-11-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
       "thumbnailUrl": "",
@@ -335,7 +318,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-11-29T03:24:33.208671",
+      "scrapedAt": "2026-11-30T03:52:02.116480",
       "status": "active"
     },
     {
@@ -344,14 +327,14 @@
       "description": "",
       "organizer": "매일경제MBN & GIA 미네르바 바칼로레아",
       "deadline": "2027-01-14",
-      "startDate": "2026-11-29",
+      "startDate": "2026-11-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=22&gbn=view&gp=1&ix=112607",
       "thumbnailUrl": "",
       "category": "other",
       "source": "wevity",
       "tags": [],
-      "scrapedAt": "2026-11-29T03:24:39.987781",
+      "scrapedAt": "2026-11-30T03:52:09.240123",
       "status": "active"
     },
     {
@@ -360,7 +343,7 @@
       "description": "",
       "organizer": "Da-Ho Construction Co., Ltd.",
       "deadline": "2027-01-15",
-      "startDate": "2026-11-29",
+      "startDate": "2026-11-30",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
       "thumbnailUrl": "",
@@ -369,7 +352,7 @@
       "tags": [
         "IT"
       ],
-      "scrapedAt": "2026-11-29T03:24:33.072042",
+      "scrapedAt": "2026-11-30T03:52:01.951456",
       "status": "active"
     }
   ]
