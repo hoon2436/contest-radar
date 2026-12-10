@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-09T07:23:58.743378",
-  "totalCount": 18,
+  "lastUpdated": "2026-12-10T10:58:38.066930",
+  "totalCount": 23,
   "contests": [
     {
       "id": "contestkorea-202611250014",
@@ -15,7 +15,7 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-12-09T07:23:23.978986",
+      "scrapedAt": "2026-12-10T10:58:15.714013",
       "status": "completed"
     },
     {
@@ -31,60 +31,61 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-12-09T07:23:23.979334",
+      "scrapedAt": "2026-12-10T10:58:15.714366",
       "status": "completed"
     },
     {
-      "id": "linkareer-370102",
-      "title": "봄날엔 [봄날엔, Ai런 맛 어때?] 공모전",
+      "id": "linkareer-370492",
+      "title": "[스페이스피플] 웹툰 캐릭터 & 네이밍 공모전 (18만원-돈의 설계자 시즌1)",
       "description": "",
       "organizer": "",
-      "deadline": "2026-12-09",
-      "startDate": "2026-12-09",
+      "deadline": "2026-12-10",
+      "startDate": "2026-12-10",
       "prize": "",
-      "url": "https://linkareer.com/activity/370102",
+      "url": "https://linkareer.com/activity/370492",
+      "thumbnailUrl": "",
+      "category": "web_mobile",
+      "source": "linkareer",
+      "tags": [
+        "웹"
+      ],
+      "scrapedAt": "2026-12-10T10:58:24.197162",
+      "status": "active"
+    },
+    {
+      "id": "linkareer-370296",
+      "title": "HAIRSTRO 숏폼 챌린지 공모전",
+      "description": "",
+      "organizer": "",
+      "deadline": "2026-12-10",
+      "startDate": "2026-12-10",
+      "prize": "",
+      "url": "https://linkareer.com/activity/370296",
       "thumbnailUrl": "",
       "category": "other",
       "source": "linkareer",
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-09T07:23:42.003162",
+      "scrapedAt": "2026-12-10T10:58:24.449219",
       "status": "active"
     },
     {
-      "id": "linkareer-369904",
-      "title": "2026년 디지털새싹 수기 공모전",
+      "id": "linkareer-370256",
+      "title": "2027 WAKEONE the LAND ✦ NO - LIMIT ✦ (웨이크원 공개 오디션)",
       "description": "",
       "organizer": "",
-      "deadline": "2026-12-09",
-      "startDate": "2026-12-09",
+      "deadline": "2026-12-10",
+      "startDate": "2026-12-10",
       "prize": "",
-      "url": "https://linkareer.com/activity/369904",
+      "url": "https://linkareer.com/activity/370256",
       "thumbnailUrl": "",
       "category": "other",
       "source": "linkareer",
-      "tags": [],
-      "scrapedAt": "2026-12-09T07:23:42.164279",
-      "status": "active"
-    },
-    {
-      "id": "linkareer-369701",
-      "title": "한국인공지능올림피아드 (KOAI) 2027",
-      "description": "",
-      "organizer": "",
-      "deadline": "2026-12-09",
-      "startDate": "2026-12-09",
-      "prize": "",
-      "url": "https://linkareer.com/activity/369701",
-      "thumbnailUrl": "",
-      "category": "ai_ml",
-      "source": "linkareer",
       "tags": [
-        "AI",
-        "인공지능"
+        "IT"
       ],
-      "scrapedAt": "2026-12-09T07:23:42.760910",
+      "scrapedAt": "2026-12-10T10:58:24.930556",
       "status": "active"
     },
     {
@@ -102,7 +103,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-09T07:23:23.977534",
+      "scrapedAt": "2026-12-10T10:58:15.712587",
       "status": "active"
     },
     {
@@ -118,7 +119,7 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-12-09T07:23:23.977721",
+      "scrapedAt": "2026-12-10T10:58:15.712768",
       "status": "active"
     },
     {
@@ -136,7 +137,44 @@
       "tags": [
         "해커톤"
       ],
-      "scrapedAt": "2026-12-09T07:23:23.978276",
+      "scrapedAt": "2026-12-10T10:58:15.713322",
+      "status": "active"
+    },
+    {
+      "id": "thinkcontest-113556",
+      "title": "BAGELJAM : CAMPUS — 서울대학교 AI 게임잼",
+      "description": "",
+      "organizer": "베이글코드",
+      "deadline": "2026-12-20",
+      "startDate": "2026-12-08",
+      "prize": "500만원",
+      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113556",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/e3a232d464c747cd9ccba5647b1d68d8.png",
+      "category": "game",
+      "source": "thinkcontest",
+      "tags": [
+        "AI",
+        "게임"
+      ],
+      "scrapedAt": "2026-12-10T10:58:18.475716",
+      "status": "active"
+    },
+    {
+      "id": "wevity-112815",
+      "title": "[한국원자력협력재단] 2027 원자력 AI 부트캠프 참가자 모집",
+      "description": "",
+      "organizer": "한국원자력협력재단",
+      "deadline": "2026-12-20",
+      "startDate": "2026-12-10",
+      "prize": "",
+      "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112815",
+      "thumbnailUrl": "",
+      "category": "other",
+      "source": "wevity",
+      "tags": [
+        "AI"
+      ],
+      "scrapedAt": "2026-12-10T10:58:29.875246",
       "status": "active"
     },
     {
@@ -145,7 +183,7 @@
       "description": "",
       "organizer": "세종사이버대학교",
       "deadline": "2026-12-20",
-      "startDate": "2026-12-09",
+      "startDate": "2026-12-10",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
       "thumbnailUrl": "",
@@ -154,7 +192,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-09T07:23:48.836502",
+      "scrapedAt": "2026-12-10T10:58:29.899868",
       "status": "active"
     },
     {
@@ -163,7 +201,7 @@
       "description": "",
       "organizer": "saaskr",
       "deadline": "2026-12-20",
-      "startDate": "2026-12-09",
+      "startDate": "2026-12-10",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112277",
       "thumbnailUrl": "",
@@ -174,7 +212,23 @@
         "웹",
         "게임"
       ],
-      "scrapedAt": "2026-12-09T07:23:53.288379",
+      "scrapedAt": "2026-12-10T10:58:33.384236",
+      "status": "active"
+    },
+    {
+      "id": "contestkorea-202612020032",
+      "title": "「제11회 국민노후보장패널조사 학술대회」 연구계획서 공모",
+      "description": "",
+      "organizer": "국민연금공단 국민연금연구원",
+      "deadline": "2026-12-27",
+      "startDate": "2026-12-01",
+      "prize": "",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612020032",
+      "thumbnailUrl": "https://www.contestkorea.com/pub/img/board/ic_new.gif",
+      "category": "other",
+      "source": "contestkorea",
+      "tags": [],
+      "scrapedAt": "2026-12-10T10:58:15.712402",
       "status": "active"
     },
     {
@@ -183,7 +237,7 @@
       "description": "",
       "organizer": "한국벤처투자",
       "deadline": "2026-12-29",
-      "startDate": "2026-12-09",
+      "startDate": "2026-12-10",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112682",
       "thumbnailUrl": "",
@@ -193,7 +247,7 @@
         "AI",
         "스타트업"
       ],
-      "scrapedAt": "2026-12-09T07:23:48.758889",
+      "scrapedAt": "2026-12-10T10:58:29.799624",
       "status": "active"
     },
     {
@@ -209,7 +263,7 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-12-09T07:23:23.978094",
+      "scrapedAt": "2026-12-10T10:58:15.713138",
       "status": "active"
     },
     {
@@ -225,7 +279,25 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-12-09T07:23:23.979164",
+      "scrapedAt": "2026-12-10T10:58:15.714195",
+      "status": "active"
+    },
+    {
+      "id": "thinkcontest-113552",
+      "title": "아르콘의 AI디어 어워즈",
+      "description": "",
+      "organizer": "컴투스 <제우스: 오만의 신>",
+      "deadline": "2026-12-31",
+      "startDate": "2026-12-10",
+      "prize": "300만원",
+      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113552",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/deaad04ab4e84f40bc972f9bd3c56adb.png",
+      "category": "other",
+      "source": "thinkcontest",
+      "tags": [
+        "AI"
+      ],
+      "scrapedAt": "2026-12-10T10:58:18.475749",
       "status": "active"
     },
     {
@@ -234,7 +306,7 @@
       "description": "",
       "organizer": "중앙대학교",
       "deadline": "2026-12-31",
-      "startDate": "2026-12-09",
+      "startDate": "2026-12-10",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
       "thumbnailUrl": "",
@@ -243,7 +315,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-09T07:23:48.862412",
+      "scrapedAt": "2026-12-10T10:58:29.924631",
       "status": "active"
     },
     {
@@ -261,7 +333,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-09T07:23:27.043255",
+      "scrapedAt": "2026-12-10T10:58:18.475816",
       "status": "active"
     },
     {
@@ -270,7 +342,7 @@
       "description": "",
       "organizer": "뉴테이크",
       "deadline": "2027-01-05",
-      "startDate": "2026-12-09",
+      "startDate": "2026-12-10",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
       "thumbnailUrl": "",
@@ -279,7 +351,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-09T07:23:48.784992",
+      "scrapedAt": "2026-12-10T10:58:29.825487",
       "status": "active"
     },
     {
@@ -288,14 +360,14 @@
       "description": "",
       "organizer": "매일경제MBN & GIA 미네르바 바칼로레아",
       "deadline": "2027-01-14",
-      "startDate": "2026-12-09",
+      "startDate": "2026-12-10",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=22&gbn=view&gp=1&ix=112607",
       "thumbnailUrl": "",
       "category": "other",
       "source": "wevity",
       "tags": [],
-      "scrapedAt": "2026-12-09T07:23:57.641408",
+      "scrapedAt": "2026-12-10T10:58:37.249486",
       "status": "active"
     },
     {
@@ -304,7 +376,7 @@
       "description": "",
       "organizer": "Da-Ho Construction Co., Ltd.",
       "deadline": "2027-01-15",
-      "startDate": "2026-12-09",
+      "startDate": "2026-12-10",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
       "thumbnailUrl": "",
@@ -313,7 +385,25 @@
       "tags": [
         "IT"
       ],
-      "scrapedAt": "2026-12-09T07:23:48.811243",
+      "scrapedAt": "2026-12-10T10:58:29.850763",
+      "status": "active"
+    },
+    {
+      "id": "thinkcontest-113545",
+      "title": "웹툰캐릭터 & 네이밍 공모전 (18만원-돈의 설계자 시즌1)",
+      "description": "",
+      "organizer": "(주) 스페이스피플",
+      "deadline": "2027-02-25",
+      "startDate": "2026-12-14",
+      "prize": "1천만원",
+      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113545",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/fc5c855300bb416ead9ba86f8397cbb0.jpg",
+      "category": "web_mobile",
+      "source": "thinkcontest",
+      "tags": [
+        "웹"
+      ],
+      "scrapedAt": "2026-12-10T10:58:18.475783",
       "status": "active"
     }
   ]
