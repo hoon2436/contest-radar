@@ -1,6 +1,6 @@
 {
-  "lastUpdated": "2026-12-27T02:08:40.652874",
-  "totalCount": 23,
+  "lastUpdated": "2026-12-28T02:33:12.209317",
+  "totalCount": 26,
   "contests": [
     {
       "id": "dacon-236749",
@@ -20,7 +20,7 @@
         "오디오",
         "딥보이스"
       ],
-      "scrapedAt": "2026-12-27T02:08:40.646802",
+      "scrapedAt": "2026-12-28T02:33:12.206643",
       "status": "completed"
     },
     {
@@ -41,7 +41,7 @@
         "컴퓨터비전",
         "고의교통사고"
       ],
-      "scrapedAt": "2026-12-27T02:08:40.646814",
+      "scrapedAt": "2026-12-28T02:33:12.206652",
       "status": "completed"
     },
     {
@@ -62,7 +62,7 @@
         "자연어처리",
         "법령 위반사항 모니터링"
       ],
-      "scrapedAt": "2026-12-27T02:08:40.646826",
+      "scrapedAt": "2026-12-28T02:33:12.206661",
       "status": "completed"
     },
     {
@@ -83,7 +83,23 @@
         "개체 매칭",
         "해운물류"
       ],
-      "scrapedAt": "2026-12-27T02:08:40.646776",
+      "scrapedAt": "2026-12-28T02:33:12.206624",
+      "status": "completed"
+    },
+    {
+      "id": "contestkorea-202612240031",
+      "title": "2027 WEC 영어말하기대회 대전",
+      "description": "",
+      "organizer": "세계언어교육사",
+      "deadline": "2026-11-06",
+      "startDate": "2026-12-24",
+      "prize": "",
+      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612240031",
+      "thumbnailUrl": "https://www.contestkorea.com/pub/img/board/ic_new.gif",
+      "category": "other",
+      "source": "contestkorea",
+      "tags": [],
+      "scrapedAt": "2026-12-28T02:32:41.661779",
       "status": "completed"
     },
     {
@@ -99,7 +115,7 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-12-27T02:08:12.267611",
+      "scrapedAt": "2026-12-28T02:32:41.662965",
       "status": "completed"
     },
     {
@@ -115,16 +131,16 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-12-27T02:08:12.267944",
-      "status": "active"
+      "scrapedAt": "2026-12-28T02:32:41.663293",
+      "status": "completed"
     },
     {
       "id": "linkareer-373402",
       "title": "학산문화사 제4회 장르불문 웹툰 공모전",
       "description": "",
       "organizer": "",
-      "deadline": "2026-12-27",
-      "startDate": "2026-12-27",
+      "deadline": "2026-12-28",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://linkareer.com/activity/373402",
       "thumbnailUrl": "",
@@ -133,7 +149,7 @@
       "tags": [
         "웹"
       ],
-      "scrapedAt": "2026-12-27T02:08:24.592250",
+      "scrapedAt": "2026-12-28T02:32:54.602199",
       "status": "active"
     },
     {
@@ -141,8 +157,8 @@
       "title": "NEXT PRODUCT : 피지컬 AI 메이커톤",
       "description": "",
       "organizer": "",
-      "deadline": "2026-12-27",
-      "startDate": "2026-12-27",
+      "deadline": "2026-12-28",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://linkareer.com/activity/373390",
       "thumbnailUrl": "",
@@ -151,25 +167,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T02:08:24.757723",
-      "status": "active"
-    },
-    {
-      "id": "contestkorea-202612140012",
-      "title": "2026년 12월 KESEL 다 함께 Christmas 영어 말하기 대회 with Compass Publishing & e-future",
-      "description": "",
-      "organizer": "한국영어말하기평가연구소 KESEL",
-      "deadline": "2026-12-29",
-      "startDate": "2026-12-01",
-      "prize": "",
-      "url": "https://www.contestkorea.com/sub/view.php?int_gbn=1&Txt_bcode=030310001&str_no=202612140012",
-      "thumbnailUrl": "https://www.contestkorea.com/img/main/icon_tip.gif",
-      "category": "other",
-      "source": "contestkorea",
-      "tags": [
-        "IT"
-      ],
-      "scrapedAt": "2026-12-27T02:08:12.268267",
+      "scrapedAt": "2026-12-28T02:32:54.758431",
       "status": "active"
     },
     {
@@ -185,7 +183,7 @@
       "category": "other",
       "source": "contestkorea",
       "tags": [],
-      "scrapedAt": "2026-12-27T02:08:12.267294",
+      "scrapedAt": "2026-12-28T02:32:41.662651",
       "status": "active"
     },
     {
@@ -203,7 +201,25 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T02:08:12.267453",
+      "scrapedAt": "2026-12-28T02:32:41.662811",
+      "status": "active"
+    },
+    {
+      "id": "thinkcontest-113862",
+      "title": "[국립경국대학교] 2027 AI 활용 융합인문 연구캠프 참가자 모집",
+      "description": "",
+      "organizer": "국립경국대학교",
+      "deadline": "2026-12-31",
+      "startDate": "2026-12-28",
+      "prize": "",
+      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113862",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/2fc847dd573f4999b6735a1c694147da.jpg",
+      "category": "other",
+      "source": "thinkcontest",
+      "tags": [
+        "AI"
+      ],
+      "scrapedAt": "2026-12-28T02:32:43.855764",
       "status": "active"
     },
     {
@@ -212,7 +228,7 @@
       "description": "",
       "organizer": "뉴테이크",
       "deadline": "2027-01-06",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112589",
       "thumbnailUrl": "",
@@ -221,7 +237,26 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T02:08:30.704277",
+      "scrapedAt": "2026-12-28T02:33:02.463350",
+      "status": "active"
+    },
+    {
+      "id": "wevity-112961",
+      "title": "DEEPX NPU Physical AI Challenge 2027 (Make it Real)",
+      "description": "",
+      "organizer": "(주)딥엑스",
+      "deadline": "2027-01-09",
+      "startDate": "2026-12-28",
+      "prize": "",
+      "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112961",
+      "thumbnailUrl": "",
+      "category": "other",
+      "source": "wevity",
+      "tags": [
+        "AI",
+        "IT"
+      ],
+      "scrapedAt": "2026-12-28T02:33:02.512467",
       "status": "active"
     },
     {
@@ -230,7 +265,7 @@
       "description": "",
       "organizer": "(주)아캐인",
       "deadline": "2027-01-12",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=113058",
       "thumbnailUrl": "",
@@ -239,7 +274,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T02:08:30.627393",
+      "scrapedAt": "2026-12-28T02:33:02.387728",
       "status": "active"
     },
     {
@@ -248,14 +283,14 @@
       "description": "",
       "organizer": "주식회사 어크로스",
       "deadline": "2027-01-12",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112974",
       "thumbnailUrl": "",
       "category": "sw_general",
       "source": "wevity",
       "tags": [],
-      "scrapedAt": "2026-12-27T02:08:34.665827",
+      "scrapedAt": "2026-12-28T02:33:06.441242",
       "status": "active"
     },
     {
@@ -264,14 +299,14 @@
       "description": "",
       "organizer": "매일경제MBN & GIA 미네르바 바칼로레아",
       "deadline": "2027-01-15",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=22&gbn=view&gp=1&ix=112607",
       "thumbnailUrl": "",
       "category": "other",
       "source": "wevity",
       "tags": [],
-      "scrapedAt": "2026-12-27T02:08:39.316208",
+      "scrapedAt": "2026-12-28T02:33:10.613444",
       "status": "active"
     },
     {
@@ -280,7 +315,7 @@
       "description": "",
       "organizer": "Da-Ho Construction Co., Ltd.",
       "deadline": "2027-01-16",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=110179",
       "thumbnailUrl": "",
@@ -289,7 +324,7 @@
       "tags": [
         "IT"
       ],
-      "scrapedAt": "2026-12-27T02:08:30.729387",
+      "scrapedAt": "2026-12-28T02:33:02.488157",
       "status": "active"
     },
     {
@@ -298,7 +333,7 @@
       "description": "",
       "organizer": "대성쎌틱에너시스 × 대성히트에너시스",
       "deadline": "2027-01-18",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=113011",
       "thumbnailUrl": "",
@@ -307,7 +342,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T02:08:30.653653",
+      "scrapedAt": "2026-12-28T02:33:02.412981",
       "status": "active"
     },
     {
@@ -316,14 +351,14 @@
       "description": "",
       "organizer": "대교랭귀지스퀘어",
       "deadline": "2027-01-21",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=113010",
       "thumbnailUrl": "",
       "category": "other",
       "source": "wevity",
       "tags": [],
-      "scrapedAt": "2026-12-27T02:08:30.678835",
+      "scrapedAt": "2026-12-28T02:33:02.437646",
       "status": "active"
     },
     {
@@ -341,7 +376,7 @@
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T02:08:14.216096",
+      "scrapedAt": "2026-12-28T02:32:43.855844",
       "status": "active"
     },
     {
@@ -350,7 +385,7 @@
       "description": "",
       "organizer": "한국정보기술진흥원",
       "deadline": "2027-01-25",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=20&gbn=view&gp=1&ix=112714",
       "thumbnailUrl": "",
@@ -360,7 +395,25 @@
         "AI",
         "인공지능"
       ],
-      "scrapedAt": "2026-12-27T02:08:30.754371",
+      "scrapedAt": "2026-12-28T02:33:02.536860",
+      "status": "active"
+    },
+    {
+      "id": "thinkcontest-113857",
+      "title": "제1회 AI 문해력 경진대회",
+      "description": "",
+      "organizer": "국제AI실무자격검정원",
+      "deadline": "2027-01-31",
+      "startDate": "2026-12-28",
+      "prize": "",
+      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113857",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/68c1e202221c4849a00691431e6760f2.jpg",
+      "category": "other",
+      "source": "thinkcontest",
+      "tags": [
+        "AI"
+      ],
+      "scrapedAt": "2026-12-28T02:32:43.855827",
       "status": "active"
     },
     {
@@ -369,7 +422,7 @@
       "description": "",
       "organizer": "컴투스",
       "deadline": "2027-02-26",
-      "startDate": "2026-12-27",
+      "startDate": "2026-12-28",
       "prize": "",
       "url": "https://www.wevity.com/?c=find&s=1&mode=ing&gub=1&cidx=21&gbn=view&gp=1&ix=112947",
       "thumbnailUrl": "",
@@ -378,25 +431,7 @@
       "tags": [
         "게임"
       ],
-      "scrapedAt": "2026-12-27T02:08:34.691721",
-      "status": "active"
-    },
-    {
-      "id": "thinkcontest-113813",
-      "title": "GoodNovel 시리즈 웹소설 공모전 (영감 버스: 첫 번째 정류장 '사랑 갈아타겠습니다!')",
-      "description": "",
-      "organizer": "굿노벨",
-      "deadline": "2027-03-02",
-      "startDate": "2026-12-02",
-      "prize": "",
-      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113813",
-      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/2f4b19b159b641e7b1d1a673cfecd09d.jpg",
-      "category": "web_mobile",
-      "source": "thinkcontest",
-      "tags": [
-        "웹"
-      ],
-      "scrapedAt": "2026-12-27T02:08:14.216220",
+      "scrapedAt": "2026-12-28T02:33:06.466232",
       "status": "active"
     },
     {
@@ -405,16 +440,34 @@
       "description": "",
       "organizer": "주식회사 우분투하우스",
       "deadline": "2027-03-10",
-      "startDate": "2026-12-24",
-      "prize": "1000000",
+      "startDate": "2026-12-21",
+      "prize": "100aksdnjs",
       "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113846",
-      "thumbnailUrl": "",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/06a4adb8fd2e49558105eaab34291a23.png",
       "category": "other",
       "source": "thinkcontest",
       "tags": [
         "AI"
       ],
-      "scrapedAt": "2026-12-27T02:08:14.216148",
+      "scrapedAt": "2026-12-28T02:32:43.855888",
+      "status": "active"
+    },
+    {
+      "id": "thinkcontest-113860",
+      "title": "Prisma Art Prize – 21st Edition (Year 6)",
+      "description": "",
+      "organizer": "Il Varco srl (IL VARCO)",
+      "deadline": "2027-04-02",
+      "startDate": "2026-12-16",
+      "prize": "€500",
+      "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113860",
+      "thumbnailUrl": "https://www.thinkcontest.com/_attach/thinkgood/contest_poster/image/d10fae1d81b3430d9287c141cea81076.jpg",
+      "category": "other",
+      "source": "thinkcontest",
+      "tags": [
+        "IT"
+      ],
+      "scrapedAt": "2026-12-28T02:32:43.855802",
       "status": "active"
     }
   ]
